@@ -39,6 +39,7 @@ No celular há analógico virtual e botões na tela, com modo canhoto e tamanho 
 - Mundo aberto de Brisaverde, Masmorra Esquecida, Caverna de Cristal, Fenda Infinita e interiores
 - Chefes, forja com conjuntos e aprimoramento até +5, natação e mergulho, clima, missões secundárias
 - Menu de opções (som, música, interface, toque, vibração, tela cheia) e suporte a controle
+- 3 slots de save com resumo (herói, nível, capítulo, tempo), autosave a cada minuto e ao trocar de mapa, exportar/importar save em arquivo
 
 ## Arquivos
 
